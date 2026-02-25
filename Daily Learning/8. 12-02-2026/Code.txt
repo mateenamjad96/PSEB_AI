@@ -1,0 +1,21 @@
+# Date: 12 Feb, 2026
+
+# walrus operator - assign and calculate at same line
+x = 5
+print(y:= x + 10)
+
+# type casting
+n = 10
+print('The data type of n is : ', type(n))
+n = float(n)
+print('The data type of n is : ', type(n))
+n = str(n)
+print(f'The data type of {n} is : ', type(n))
+
+# bin() function
+x = 5
+y = bin(x)
+print(y)
+# again covert to int
+print(int(y, 2))
+print(y)

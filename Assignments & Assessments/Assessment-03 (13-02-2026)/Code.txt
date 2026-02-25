@@ -1,0 +1,44 @@
+# Q1. Print a welcome message
+# Write a Python program to print the message "Welcome to Python Programming!"
+print("Q1:")
+print('Welcome to Python Programming!')
+
+
+# Q2. Swap Two Variables
+# Write a Python program that takes two numbers in two variables and swaps them.
+print("\nQ2:")
+first_num = 4
+second_num = 5
+print("First number:", first_num)
+print("Second number:", second_num)
+# After Swapping
+third = first_num
+first_num = second_num
+second_num = third
+print("--- After swapping ---")
+print("First number:", first_num)
+print("Second number:", second_num)
+
+
+# Q3. Swap Two Variables
+# Write a Python program that takes two numbers in two variables and swaps them without using third variable.
+print("\nQ3:")
+first_num = 4
+second_num = 5
+print("First number:", first_num)
+print("Second number:", second_num)
+# Swapping
+first_num = first_num + second_num
+second_num = first_num - second_num
+first_num = first_num - second_num
+print("--- After Swapping ---")
+print("First number:", first_num)
+print("Second number:", second_num)
+
+
+# Q4. Convert Temperature from Celsius to Fahrenheit
+# Write a Python program that converts a temperature from Celsius to Fahrenheit using the formula:
+print("\nQ4:")
+Celsius_temp = float(input("Enter temperature: "))
+F = 9/5 * Celsius_temp + 32
+print("Temperature in Fahrenheit:", F)

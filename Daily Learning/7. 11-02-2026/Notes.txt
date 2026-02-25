@@ -1,0 +1,44 @@
+Topic's:
+- Variables
+- data types
+_________________
+
+Assignment
+github link: https://github.com/Kamran-it009/NAVTTC-Classes/tree/main/Assignments/Week-1
+
+# Task-01: Printing a message
+print("Hello, everyone! I am learning python. 😄")
+
+# Task 2: Declaring Variables
+name = "Mateen"
+age = 20
+favorite_animal = "lion"
+print("Name:", name)
+print("Age:", age)
+print("Favorite Animal: ", favorite_animal)
+
+# Task 3: Combining Variables in a Message
+print(f'My name is {name}, I am {age} years old, and I love {favorite_animal}!')
+
+# Task 4: Playing with Different Data Types
+favorite_movie = "Toy Story"
+birth_year = 2001
+price_of_snack = 20.5
+
+print("Favorite Movie:", favorite_movie)
+print("Birth Year:", birth_year)
+print("Price of Snack:", price_of_snack)
+
+# Task 5: Your Favorite Hobby
+hobby = "reading books"
+print(f"My favorite hobby is {hobby}")
+
+# Extra Challenge -  adding two numbers using three variables
+a = 3
+b = 7
+c = a + b
+print("a = ", a)
+print("b = ", b)
+print("c = ", c, "(a and b combined!)")
+___________________________
+

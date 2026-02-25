@@ -1,0 +1,31 @@
+pycharm file name: C:\Users\USER\PycharmProjects\PythonProject\PSEB_coding
+
+- python variables
+- strings
+  - end
+  - concatenation
+
+
+code:
+
+# test line
+print('Hello')
+
+# String with double quotes
+print("This is string with double quotes")
+
+# String with single quotes
+print('This is string with double quotes')
+
+# single quotes within string
+print("There is single's quotes inside also")
+
+# double quotes within string
+print('there is double quotes, "we are learning python"')
+
+#sep paramenter (separator) - The sep parameter defines what character(s) should be placed between multiple objects in a single print() call
+print('We', 'are', 'learning', 'python', sep='--')
+
+# end parameter (End character) - The end parameter defines what character(s) should be printed after the last object
+print('this is multiline', end='--')
+print('new line')
